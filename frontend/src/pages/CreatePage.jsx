@@ -1,5 +1,5 @@
 const CreatePage = () => {
-    return <div>CreatePage</div>;
+    return <div><h1>CreatePage</h1></div>;
 }
 
 export default CreatePage;

@@ -1,7 +1,8 @@
 import CreatePage from "./CreatePage";
 
 const HomePage = () => {
-    return <div>HomePage</div>
+    return <div><h2>HomePage</h2>
+        </div>
 };
 
-export default CreatePage;
+export default HomePage;
