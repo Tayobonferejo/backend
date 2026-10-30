@@ -1,8 +1,12 @@
-import express, { request, response } from "express"; 
+
 import notesRoutes from "./routes/notesRoutes.js"
 import { connectDB } from "./config/db.js";
-import dotenv from "dotenv";
 import rateLimiter from "./middleware/ratelimiter.js";
+
+
+import express, { request, response } from "express"; 
+import dotenv from "dotenv"; 
+import cors from "cors"
 
 dotenv.config();
 
@@ -12,6 +16,7 @@ const PORT = process.env.PORT
 connectDB();
 
 // middleware
+app.use(cors());
 app.use(express.json());
 app.use(rateLimiter);
 app.use((request,response,next) => {
